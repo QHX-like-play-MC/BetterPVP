@@ -1,0 +1,8 @@
+{
+  "title.betterpvp.config": "BetterPVP Config",
+  "category.betterpvp.general": "General",
+  "option.betterpvp.enable": "Enable Quick Switch",
+  "option.betterpvp.startSlot": "Start Slot (1-9)",
+  "option.betterpvp.targetSlot": "Target Slot (1-9)",
+  "option.betterpvp.switchBack": "Switch Back After Attack"
+}

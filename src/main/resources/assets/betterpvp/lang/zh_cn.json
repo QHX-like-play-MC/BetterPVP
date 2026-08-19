@@ -1,0 +1,8 @@
+{
+  "title.betterpvp.config": "BetterPVP 配置",
+  "category.betterpvp.general": "通用设置",
+  "option.betterpvp.enable": "启用秒切功能",
+  "option.betterpvp.startSlot": "起始物品栏 (1-9)",
+  "option.betterpvp.targetSlot": "目标物品栏 (1-9)",
+  "option.betterpvp.switchBack": "攻击后自动切回起始栏"
+}
