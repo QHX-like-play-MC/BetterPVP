@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "betterpvp",
+  "version": "2.0.0",
+  "name": "BetterPVP",
+  "description": "秒切PVP模组",
+  "authors": ["qihaoxuan_MC"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/betterpvp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.betterpvp.BetterPVP"
+    ],
+    "client": [
+      "com.betterpvp.BetterPVPClient"
+    ],
+    "modmenu": [
+      "com.betterpvp.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "betterpvp.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "yet-another-config-lib": "*"
+  }
+}
